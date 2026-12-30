@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ankrivtpleytop.github.io/visual-winda/sitemap.xml
